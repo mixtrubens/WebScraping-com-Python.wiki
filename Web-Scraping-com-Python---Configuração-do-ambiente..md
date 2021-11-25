@@ -44,7 +44,7 @@
 
 ![](https://dicasdepython.com.br/images/variavel-de-ambiente/adicionar-pasta-scripts-do-python-no-path.png)
 
-  **2.7** Com a variável de ambiente configurada, agora vamos atualizar o gerenciador e verificar está funcionando.Abra o gerenciador de tarefas e digite o seguinte comando:
+  **2.7** Com a variável de ambiente configurada, agora vamos atualizar o gerenciador e verificar está funcionando.Abra o CMD e digite o seguinte comando:
 
 _**pip3 install --upgrade pip**_
 
@@ -63,7 +63,7 @@ Se tudo estiver certo ele mostrará a versão mais atualizada.
 
   **3.2** Agora iremos baixar a imagem do navegador, no caso o Chromedriver, mas antes precisa verificar qual a versão do seu navegador. No Google chrome na aba superior direita com icone de tres pontos verticais, clique e depois selecione > Help > About Google Chrome
 
-  **3.3** Baixe o arquivo no https://chromedriver.chromium.org/downloads[nesse link ] com a versão compativel de seu navegador.
+  **3.3** Baixe o arquivo no https://chromedriver.chromium.org/downloads[nesse link] com a versão compativel de seu navegador.
 
   **3.4** Após o Download extraia o arquivo na pasta do python, ou na pasta de onde está o seu código python.
 * No meu caso  
